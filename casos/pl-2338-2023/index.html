@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-l="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PL 2.338/2023 — Lexiograph Watch</title>
+<meta name="description" content="Estudo de caso: árvore de apensação e sequência de urgência do PL 2.338/2023 (Marco Legal da IA).">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="../../"><img class="dark-inv" src="../../assets/hubstry-logo.png" alt="Hubstry"><span>Lexiograph <b>Watch</b></span></a>
+<nav aria-label="Principal"><a href="../../"><span lang="pt">Início</span><span lang="en">Home</span></a><a href="../../tese/"><span lang="pt">Tese</span><span lang="en">Thesis</span></a><a href="../../monitor/"><span lang="pt">Monitor</span><span lang="en">Monitor</span></a><a href="../../casos/pl-2338-2023/" aria-current="page"><span lang="pt">PL 2.338/2023</span><span lang="en">Bill 2,338/2023</span></a><a href="../../hubstry/"><span lang="pt">Hubstry</span><span lang="en">Hubstry</span></a></nav>
+<div class="hdr-r"><img class="bd" src="../../assets/nvidia-inception.svg" alt="NVIDIA Inception Program"><button id="lang" type="button" aria-label="Mudar idioma / Switch language">EN</button></div>
+</div><div class="mnav"><a href="../../"><span lang="pt">Início</span><span lang="en">Home</span></a><a href="../../tese/"><span lang="pt">Tese</span><span lang="en">Thesis</span></a><a href="../../monitor/"><span lang="pt">Monitor</span><span lang="en">Monitor</span></a><a href="../../casos/pl-2338-2023/" aria-current="page"><span lang="pt">PL 2.338/2023</span><span lang="en">Bill 2,338/2023</span></a><a href="../../hubstry/"><span lang="pt">Hubstry</span><span lang="en">Hubstry</span></a></div></header>
+<main>
+<style>.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}.upd{font-size:14px;color:var(--mute)}
+.tree{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 10px}
+.tree h3{font-size:17px}.tree p{font-size:14px;margin:0 0 12px}
+.tree ul{list-style:none;margin:0;padding-left:18px;border-left:1px solid var(--line)}
+.tree>ul{padding-left:0;border:0}
+.tree li{position:relative;padding:3px 0 3px 12px}
+.tree li::before{content:"";position:absolute;left:-1px;top:15px;width:11px;border-top:1px solid var(--line)}
+.tree>ul>li::before{display:none}
+.n{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg);white-space:nowrap}
+.n.root{background:var(--ink);color:var(--bg);border-color:var(--ink);font-size:14px}
+.n.l1{border-color:var(--tl)}.n.hot{background:var(--hl);border-color:var(--or)}.n.deep{border-style:dashed;border-color:var(--or)}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mute);margin-top:12px}
+
+
+.seq{display:grid;gap:14px;margin-top:22px}
+.ev{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.ev time{font-weight:800;font-size:22px;color:var(--or)}.ev h3{font-size:18px;margin-bottom:4px}.ev p{margin:0;font-size:15px}
+.ev.big{border-color:var(--tl)}.ev.big time{color:var(--tl)}
+.gap{font-size:13px;color:var(--mute);padding-left:126px}
+@media(max-width:600px){.ev{grid-template-columns:minmax(0,1fr)}.gap{padding-left:0}}
+
+
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:20px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:600}td.chg{color:var(--or);font-weight:600}
+
+
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.hash{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+
+.src li{margin-bottom:6px}.disc{font-size:15px}</style><div class="hero" id="top"><div class="w">
+<div>
+<div class="kick"><span lang="pt">Estudo de caso · Marco Legal da IA</span><span lang="en">Case study · Brazil's AI Bill</span></div>
+<h1><span lang="pt">PL 2.338/2023: urgência aprovada, mérito ainda sem voto</span><span lang="en">Bill 2,338/2023: urgency approved, merits not yet voted</span></h1>
+<p><span lang="pt">O projeto que regula a inteligência artificial no Brasil chegou ao Plenário da Câmara como uma árvore de 45 projetos apensados. Esta página reconstrói essa estrutura e a sequência de atos de dezembro de 2026, a partir dos dados abertos oficiais.</span><span lang="en">The bill regulating artificial intelligence in Brazil reached the Chamber floor as a tree of 45 attached bills. This page reconstructs that structure and the December 2026 sequence of acts from official open data.</span></p>
+<div class="figs">
+<div><b>45</b><span lang="pt">projetos apensados</span><span lang="en">attached bills</span></div>
+<div><b>68,9%</b><span lang="pt">em níveis indiretos (31 de 45)</span><span lang="en">at indirect levels (31 of 45)</span></div>
+<div><b>298 × 154</b><span lang="pt">votos pela urgência, em 16/12</span><span lang="en">votes for urgency, 16 Dec</span></div>
+<div><b>0</b><span lang="pt">pareceres de comissão até 14/12</span><span lang="en">committee reports up to 14 Dec</span></div>
+</div>
+<div class="upd"><span lang="pt">Dados até 17/12/2026, 06h22 (Brasília). Fonte: API de dados abertos da Câmara dos Deputados.</span><span lang="en">Data up to 17 Dec 2026, 06:22 (Brasília). Source: Chamber of Deputies open data API.</span></div>
+</div>
+<div id="arvore"></div>
+</div></div>
+
+
+<section id="sequencia"><div class="w">
+<h2><span lang="pt">15 de dezembro: três requerimentos em 72 minutos</span><span lang="en">15 December: three requests in 72 minutes</span></h2>
+<p class="mute"><span lang="pt">O registro mostra a ordem dos atos e quem os assinou. Os motivos não constam do registro e não são inferidos aqui.</span><span lang="en">The record shows the order of acts and who signed them. Motives are not in the record and are not inferred here.</span></p>
+<div class="seq">
+<div class="ev"><time>2025</time><div><h3>REQ 3.787/2025</h3><p><span lang="pt">Antecedente: pedido de urgência (art. 155 do Regimento Interno) para o PL 3.967/2025, um dos apensados. Situação em 17/12: aguardando deliberação.</span><span lang="en">Background: urgency request (Internal Rules art. 155) for Bill 3,967/2025, one of the attached bills. Status on 17 Dec: awaiting deliberation.</span></p></div></div>
+<div class="ev"><time>19h18</time><div><h3>REQ 4.686/2026</h3><p><span lang="pt">Laura Carneiro pede a desapensação do PL 3.967/2025 do PL 2.338/2023.</span><span lang="en">Laura Carneiro requests that Bill 3,967/2025 be detached from Bill 2,338/2023.</span></p></div></div>
+<div class="gap"><span lang="pt">34 minutos depois</span><span lang="en">34 minutes later</span></div>
+<div class="ev big"><time>19h52</time><div><h3>REQ 4.689/2026</h3><p><span lang="pt">Rodrigo Gambale pede urgência diretamente para o PL 2.338/2023.</span><span lang="en">Rodrigo Gambale requests urgency directly for Bill 2,338/2023.</span></p></div></div>
+<div class="gap"><span lang="pt">38 minutos depois</span><span lang="en">38 minutes later</span></div>
+<div class="ev"><time>20h30</time><div><h3>REQ 4.690/2026</h3><p><span lang="pt">Laura Carneiro e Rodrigo Gambale pedem a retirada de tramitação do REQ 3.787/2025.</span><span lang="en">Laura Carneiro and Rodrigo Gambale request the withdrawal of REQ 3,787/2025.</span></p></div></div>
+<div class="ev big"><time>16/12</time><div><h3><span lang="pt">Urgência aprovada: 298 × 154, 2 abstenções</span><span lang="en">Urgency approved: 298 to 154, 2 abstentions</span></h3><p><span lang="pt">À noite, o relator apresenta dois pareceres preliminares de Plenário. A matéria não é apreciada e segue aguardando deliberação. Os pedidos de 19h18 e 20h30 não tinham deliberação registrada em 17/12.</span><span lang="en">That evening the rapporteur files two preliminary floor reports. The bill is not voted on and remains awaiting deliberation. The 19:18 and 20:30 requests had no recorded deliberation on 17 Dec.</span></p></div></div>
+</div>
+</div></section>
+
+<section id="comparacao"><div class="w">
+<h2><span lang="pt">A estrutura não mudou; o regime, sim</span><span lang="en">The structure held; the regime changed</span></h2>
+<p class="mute"><span lang="pt">Duas coletas, cada uma preservada com uma assinatura digital (hash SHA-256). A primeira foi reverificada antes da segunda.</span><span lang="en">Two collections, each preserved with a digital fingerprint (SHA-256 hash). The first was re-verified before the second.</span></p>
+<table class="stack">
+<thead><tr><th><span lang="pt">Indicador</span><span lang="en">Indicator</span></th><th>T₀ · 14/12, 19h36</th><th>T₁ · 17/12, 06h22</th></tr></thead>
+<tbody>
+<tr><td><span lang="pt">Urgência do REQ 4.689/2026</span><span lang="en">Urgency (REQ 4,689/2026)</span></td><td><span lang="pt">Não existia</span><span lang="en">Not filed</span></td><td class="chg"><span lang="pt">Aprovada</span><span lang="en">Approved</span></td></tr>
+<tr><td><span lang="pt">Projetos apensados</span><span lang="en">Attached bills</span></td><td>45 (14 + 31)</td><td>45 (14 + 31)</td></tr>
+<tr><td><span lang="pt">Profundidade da árvore</span><span lang="en">Tree depth</span></td><td>5</td><td>5</td></tr>
+<tr><td><span lang="pt">Tramitações do PL 2.338</span><span lang="en">Procedural records, Bill 2,338</span></td><td>393</td><td class="chg">402</td></tr>
+<tr><td><span lang="pt">Pareceres de Plenário</span><span lang="en">Floor reports</span></td><td>0</td><td class="chg"><span lang="pt">2 preliminares</span><span lang="en">2 preliminary</span></td></tr>
+<tr><td><span lang="pt">Emendas de Plenário</span><span lang="en">Floor amendments</span></td><td>0</td><td class="chg">22</td></tr>
+<tr><td><span lang="pt">Mérito votado</span><span lang="en">Merits voted</span></td><td><span lang="pt">Não</span><span lang="en">No</span></td><td><span lang="pt">Não</span><span lang="en">No</span></td></tr>
+</tbody></table>
+</div></section>
+
+<section id="metodo"><div class="w">
+<h2><span lang="pt">Como os dados foram obtidos</span><span lang="en">How the data were obtained</span></h2>
+<div class="cols">
+<div>
+<p><span lang="pt">Os dados vêm da API de dados abertos da Câmara dos Deputados, a base pública que alimenta o portal da Casa. Foram feitas duas coletas. Registros duplicados foram removidos. A estrutura de dependência entre os projetos foi reconstruída a partir dos despachos oficiais de apensação. O total de 45 apensados foi conferido com a Ordem do Dia publicada pela Câmara.</span><span lang="en">The data come from the Chamber of Deputies open data API, the public base behind the Chamber's portal. Two collections were made. Duplicate records were removed. The dependency structure among bills was rebuilt from official attachment orders. The total of 45 attached bills was checked against the Order of the Day published by the Chamber.</span></p>
+<p><span lang="pt">Limites: o registro documenta atos formais, não negociações. Os horários de sessão são horários de referência, não a hora real das votações. As ferramentas de coleta e análise são proprietárias.</span><span lang="en">Limits: the record documents formal acts, not negotiations. Session times are reference times, not actual voting times. The collection and analysis tools are proprietary.</span></p>
+</div>
+<div>
+<p class="mute"><span lang="pt">Assinaturas digitais das coletas</span><span lang="en">Digital fingerprints of the collections</span></p>
+<div class="hash"><b>T₀</b> · SHA-256<br><code>6111a0f97bb7bf21dc5d1dd7aeb5959071db65d71b7b862a1b95d794d44fe6af</code></div>
+<div class="hash"><b>T₁</b> · SHA-256<br><code>713a15a903648386bb3e99829343760e784ae2e6b48b0ffa37057a16144e587f</code></div>
+</div>
+</div>
+</div></section>
+
+<section id="acompanhe" style="background:var(--ink);color:var(--bg);border:0"><div class="w">
+<h2 style="color:var(--bg)"><span lang="pt">Acompanhe o Monitor</span><span lang="en">Follow the Monitor</span></h2>
+<p style="color:var(--bg);opacity:.85"><span lang="pt">O acesso aberto traz a situação de cada matéria, a árvore resumida e os estudos de caso. A assinatura, em preparação, trará alertas de mudança, histórico completo entre coletas, exportação de dados e relatórios sob encomenda.</span><span lang="en">Open access covers each item's status, the summary tree and case studies. The subscription, in preparation, will add change alerts, full history across collections, data export and custom reports.</span></p>
+<a class="cta" href="mailto:globaldeeptechecosystem@hubstry.dev?subject=Lexiograph%20Watch%20-%20lista%20de%20espera"><span lang="pt">Entrar na lista de espera</span><span lang="en">Join the waitlist</span></a>
+<p style="color:var(--bg);opacity:.85;font-size:14px;margin-top:10px">globaldeeptechecosystem@hubstry.dev</p>
+</div></section>
+
+<section><div class="w">
+<h2><span lang="pt">Fontes e transparência</span><span lang="en">Sources and disclosure</span></h2>
+<ul class="src">
+<li><a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"><span lang="pt">Ficha de tramitação do PL 2.338/2023</span><span lang="en">Bill 2,338/2023 procedural record</span></a></li>
+<li><a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665839"><span lang="pt">Ficha do REQ 4.689/2026 (urgência)</span><span lang="en">REQ 4,689/2026 record (urgency)</span></a></li>
+<li><a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560605"><span lang="pt">Ficha do REQ 3.787/2025</span><span lang="en">REQ 3,787/2025 record</span></a></li>
+<li><a href="https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"><span lang="pt">Regimento Interno da Câmara dos Deputados</span><span lang="en">Internal Rules of the Chamber of Deputies</span></a></li>
+<li><a href="https://www.linkedin.com/pulse/o-marco-legal-da-ia-e-urg%C3%AAncia-por-apensa%C3%A7%C3%A3o-que-os-guilherme-bagaf"><span lang="pt">Artigo de análise (15/12/2026, em português)</span><span lang="en">Analysis article (15 Dec 2026, in Portuguese)</span></a></li>
+</ul>
+<p class="disc mute"><span lang="pt">Transparência: o Lexiograph é um produto da Hubstry Deep Tech. A Hubstry é associada à ABES (Associação Brasileira das Empresas de Software) e à Assespro-RJ. Seu fundador é associado à ABRIA. ABES, Confederação Assespro e ABRIA assinaram <a href="https://abes.org.br/wp-content/uploads/2026/12/Carta-aberta-ao-Congresso-Nacional-PL-2338-.pdf">carta aberta ao Congresso</a> sobre o PL 2.338/2023. Esta página apresenta dados do registro oficial e não representa posição dessas entidades.</span><span lang="en">Disclosure: Lexiograph is a Hubstry Deep Tech product. Hubstry is a member of ABES (Brazilian Association of Software Companies) and Assespro-RJ. Its founder is a member of ABRIA. ABES, the Assespro Confederation and ABRIA signed an <a href="https://abes.org.br/wp-content/uploads/2026/12/Carta-aberta-ao-Congresso-Nacional-PL-2338-.pdf">open letter to Congress</a> on Bill 2,338/2023. This page presents data from the official record and does not represent those organisations' positions.</span></p>
+</div></section>
+
+
+</main>
+<footer><div class="w">
+<img class="lg dark-inv" src="../../assets/hubstry-logo.png" alt="Hubstry">
+<img class="bd" src="../../assets/nvidia-inception.svg" alt="NVIDIA Inception Program">
+<small>© 2026 Hubstry Deep Tech · Lexiograph Watch · <span lang="pt">Dados públicos oficiais; análise e ferramentas proprietárias.</span><span lang="en">Official public data; proprietary analysis and tools.</span> · <a href="mailto:globaldeeptechecosystem@hubstry.dev">globaldeeptechecosystem@hubstry.dev</a></small>
+</div></footer>
+<script src="../../assets/site.js"></script>
+<script>
+{
+const T={"PL 2338/2023":{"PL 1685/2025":{"PL 1969/2025":{"PL 6172/2025":{}}},"PL 2968/2025":{"PL 4455/2025":{}},"PL 2983/2025":{"PL 6036/2025":{"PL 974/2026":{}},"PL 6102/2025":{}},"PL 3009/2025":{"PL 6708/2025":{"PL 3615/2026":{},"PL 7137/2025":{}}},"PL 3060/2026":{},"PL 3782/2025":{"PL 5433/2025":{"PL 5800/2025":{}}},"PL 3783/2025":{},"PL 3967/2025":{"PL 5324/2025":{},"PL 6326/2025":{"PL 1528/2026":{},"PL 453/2026":{},"PL 83/2026":{}},"PL 6336/2025":{"PL 1443/2026":{}}},"PL 4308/2025":{},"PL 4358/2025":{"PL 1523/2026":{"PL 4302/2026":{"PL 4701/2026":{"PL 4734/2026":{}}}},"PL 704/2026":{},"PL 728/2026":{"PL 3560/2026":{},"PL 4388/2026":{"PL 4692/2026":{}}},"PL 904/2026":{"PL 1542/2026":{},"PL 3382/2026":{}}},"PL 6237/2025":{},"PL 6270/2025":{},"PL 6479/2025":{},"PL 7132/2025":{"PL 762/2026":{}}}};
+const deep=new Set(["PL 4358/2025","PL 1523/2026","PL 4302/2026","PL 4701/2026","PL 4734/2026"]);
+const fmt=s=>s.replace(/(\d)(\d{3})\//,'$1.$2/');
+const li=(k,v,d)=>{const c=d===0?'root':k==='PL 3967/2025'?'hot':deep.has(k)?'deep':d===1?'l1':'';const kids=Object.entries(v);return `<li><span class="n ${c}">${fmt(k)}</span>${kids.length?`<ul>${kids.map(([a,b])=>li(a,b,d+1)).join('')}</ul>`:''}</li>`};
+document.getElementById('arvore').innerHTML=`<div class="tree"><h3><span lang="pt">Árvore de apensação</span><span lang="en">Attachment tree</span></h3><p class="mute"><span lang="pt">14 projetos ligados direto ao principal; 31 em níveis abaixo.</span><span lang="en">14 bills attached directly to the principal; 31 at lower levels.</span></p><ul>${li('PL 2338/2023',T['PL 2338/2023'],0)}</ul><div class="leg"><span><span class="n hot">PL 3.967/2025</span> <span lang="pt">alvo da urgência lateral</span><span lang="en">target of the lateral urgency</span></span><span><span class="n deep">···</span> <span lang="pt">ramo mais profundo (5 níveis)</span><span lang="en">deepest branch (5 levels)</span></span></div></div>`;
+}
+</script>
+</body>
+</html>
